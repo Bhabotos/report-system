@@ -1,0 +1,13 @@
+{
+  "name": "report-system",
+  "version": "1.0.0",
+  "description": "Daily Task Management and Work Update Reporting Tool",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --legacy-peer-deps --prefix frontend",
+    "backend": "npm start --prefix backend",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

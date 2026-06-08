@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.env
+dist/
+backend/tasks.db
+backend/tasks.db-*
+backend/uploads/
